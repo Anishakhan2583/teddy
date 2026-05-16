@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .setting
+      {
+        display: flex;
+        justify-content: center;
+        margin-top: 100px;
+      }
+      .header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+        background-color:rgb(238, 176, 176) ;
+        border-radius: 10px;
+      }
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 90%;
+        height: 100%;
+       
+      }
+      .nav ul,
+      li a {
+        font-size: 16px;
+        font-family: cursive;
+        font-style: italic;
+        list-style-type: none;
+        text-decoration: none;
+      }
+      ul,
+      li a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10%;
+        color: black;
+        font-size: 15px;
+        font-weight: bold;
+      }
+     
+      .img {
+        width: 250px;
+        height: 350px;
+        border-radius: 10px;
+      }
+      p {
+        font-size: 15px;
+      }
+      .mid_section {
+        width: 300px;
+        height: 100%;
+        border-radius: 10px;
+        background-color: rgb(238, 176, 176);
+        display: block;
+        justify-content: center;
+        align-items: center;
+        padding: 2%;
+      }
+      .teddy {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 2%;
+      }
+      .star {
+        text-shadow: 1px 1px 1px black;
+        color: yellow;
+      }
+      .shopping{
+        color: transparent;
+        background: linear-gradient(to right, white , black);
+        -webkit-background-clip: text;
+        
+      }
+      .veiw{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 5px; 
+      }
+      .btn{
+        padding: 1%;
+        border-radius: 5px;
+      }
+    </style>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- navbar -->
+    <header class="header">
+      <nav class="nav">
+        <h1 class="shopping">SHOPPING</h1>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Service</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- mid section -->
+    <div class="setting">
+    <div class="mid_section">
+      <div class="teddy">
+        <img
+          class="img"
+          src="https://i.pinimg.com/736x/a6/5a/5a/a65a5ac5174fd1f6b652e8a29bd0bf0f.jpg"
+          alt="pic"
+        />
+      </div>
+      <h3>Teddy bear</h3>
+      <p>
+        "A teddy bear is a hug you can hold forever"."A bedroom without a Teddy
+        is like a face without a smile"."Love is like a teddy bear—soft, warm,
+        and always there when you need comfort"."A Teddy bear does not depend
+        upon mechanics to give him the semblance of life. He is loved – and
+        therefore he lives"."You really don't have to be young to find a friend
+        in a Teddy bear"."Cry hugging a teddy and you will never be judged".
+      </p>
+      <div class="star">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+      <div class="veiw">
+        <button type="button" class="btn" ><a href="veiwmore.html" >veiw more</a></button>
+      </div>
+    </div>
+</div>
+
+  </body>
+</html>
